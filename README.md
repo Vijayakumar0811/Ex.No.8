@@ -38,7 +38,8 @@ To demonstrate the ability of text-to-image generation tools to reproduce existi
 
 The reference image contains two small birds sitting together on a tree branch surrounded by colourful flowers.
 
-![Original Birds Image](images/original-birds.png)
+<img width="175" height="177" alt="Original Birds image" src="https://github.com/user-attachments/assets/27ad8357-ff61-4529-ac5e-8c3bae8ba614" />
+
 
 ## 2. Image Analysis
 
@@ -64,9 +65,8 @@ Create a beautiful artistic painting featuring two small blue and orange birds s
 
 ## 5. Generated Image
 
-**Placeholder for the final AI-generated image.**
+<img width="883" height="887" alt="Generated Birds image" src="https://github.com/user-attachments/assets/3f0454a7-f6ba-44e6-968d-1fd0dcc83b2c" />
 
-![Generated Birds Image](images/generated-birds.png)
 
 ## 6. Comparison Report
 
@@ -89,7 +89,8 @@ Create a beautiful artistic painting featuring two small blue and orange birds s
 
 The reference image features a beautiful white unicorn with a golden horn, flowing pink and purple hair, and colourful floral decorations.
 
-![Original Unicorn Image](images/original-unicorn.png)
+<img width="176" height="176" alt="Original Unicorn image" src="https://github.com/user-attachments/assets/4e581c84-2351-4920-8cc6-800d89aea051" />
+
 
 ## 2. Image Analysis
 
@@ -117,9 +118,8 @@ Create a highly detailed fantasy digital painting of a beautiful white unicorn s
 
 ## 5. Generated Image
 
-**Placeholder for the final AI-generated image.**
+<img width="873" height="887" alt="Generated Unicorn image" src="https://github.com/user-attachments/assets/c97d1af4-25b1-4740-8645-da4f6f513cc4" />
 
-![Generated Unicorn Image](images/generated-unicorn.png)
 
 ## 6. Comparison Report
 

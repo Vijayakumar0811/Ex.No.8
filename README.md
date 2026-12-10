@@ -37,7 +37,7 @@ To demonstrate the ability of text-to-image generation tools to reproduce existi
 
 The reference image contains two small birds sitting together on a tree branch surrounded by colourful flowers.
 
-<img width="175" height="177" alt="Original Birds image" src="https://github.com/user-attachments/assets/27ad8357-ff61-4529-ac5e-8c3bae8ba614" />
+<img width="870" height="887" alt="Original Birds image" src="https://github.com/user-attachments/assets/27ad8357-ff61-4529-ac5e-8c3bae8ba614" />
 
 
 ## 2. Image Analysis
@@ -88,7 +88,7 @@ Create a beautiful artistic painting featuring two small blue and orange birds s
 
 The reference image features a beautiful white unicorn with a golden horn, flowing pink and purple hair, and colourful floral decorations.
 
-<img width="176" height="176" alt="Original Unicorn image" src="https://github.com/user-attachments/assets/4e581c84-2351-4920-8cc6-800d89aea051" />
+<img width="870" height="886" alt="Original Unicorn image" src="https://github.com/user-attachments/assets/4e581c84-2351-4920-8cc6-800d89aea051" />
 
 
 ## 2. Image Analysis

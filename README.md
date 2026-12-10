@@ -1,8 +1,7 @@
 # Experiment 8: Reproducing an Image Using Prompts for Image Generation
 
-**Date:** 
-
-**Register Number:** 
+### NAME: VIJAYAKUMAR S
+### REG NO: 212224040359
 
 ## Aim
 
